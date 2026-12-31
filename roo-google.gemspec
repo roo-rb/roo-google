@@ -18,8 +18,10 @@ Gem::Specification.new do |spec|
   spec.test_files    = spec.files.grep(%r{^(test|spec|features)/})
   spec.require_paths = ["lib"]
 
-  spec.add_dependency "roo", ">= 2.0", "< 3"
+  spec.required_ruby_version = ">= 3.3.0"
+
+  spec.add_dependency "roo", ">= 4.0.1", "< 5"
   spec.add_dependency "google_drive", '~> 2'
 
-  spec.add_development_dependency "rake", "~> 10.0"
+  spec.add_development_dependency "rake", ">= 10.0"
 end
